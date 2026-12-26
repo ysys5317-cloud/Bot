@@ -1,2 +1,2 @@
+pendulum==3.0.0
 highrise-bot-sdk
-yt-dlp
