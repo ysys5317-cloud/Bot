@@ -1,0 +1,10 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "packages": {
+    "deno": "latest"
+  },
+  "deploy": {
+    "aptPackages": ["...", "ffmpeg"],
+    "startCommand": "highrise bot:Bot $ROOM_ID $API_TOKEN"
+  }
+}
